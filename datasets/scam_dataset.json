@@ -1,0 +1,670 @@
+[
+  {
+    "id": "tr-01",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "OTP scam",
+    "taxonomy_module": "A. OTP & Authentication",
+    "text": "Dear customer, your bank KYC is pending and account will be blocked today. Share the 6-digit OTP sent to your phone with our verification officer immediately."
+  },
+  {
+    "id": "tr-02",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "OTP scam",
+    "taxonomy_module": "A. OTP & Authentication",
+    "text": "Sir I am calling from SBI card department. To stop annual fee deduction, tell me the verification code you just received on SMS."
+  },
+  {
+    "id": "tr-03",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "OTP scam",
+    "taxonomy_module": "A. OTP & Authentication",
+    "text": "Your Aadhaar SIM card will be deactivated in 2 hours. Read out the confirmation pin code so we can update your KYC."
+  },
+  {
+    "id": "tr-04",
+    "split": "train",
+    "language": "hi",
+    "label": "scam",
+    "ml_category": "OTP scam",
+    "taxonomy_module": "A. OTP & Authentication",
+    "text": "आपका बैंक खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करने के लिए आपके मोबाइल पर आया OTP कोड अभी बताएं।"
+  },
+  {
+    "id": "tr-05",
+    "split": "train",
+    "language": "kn",
+    "label": "scam",
+    "ml_category": "OTP scam",
+    "taxonomy_module": "A. OTP & Authentication",
+    "text": "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆ ಇಂದು ಬ್ಲಾಕ್ ಆಗುತ್ತದೆ. ಕೆವೈಸಿ ಅಪ್ಡೇಟ್ ಮಾಡಲು ನಿಮ್ಮ ಫೋನಿಗೆ ಬಂದಿರುವ ಓಟಿಪಿ ಕೋಡ್ ತಕ್ಷಣ ಹೇಳಿ."
+  },
+  {
+    "id": "tr-06",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Phishing",
+    "taxonomy_module": "A. OTP & Authentication",
+    "text": "URGENT: Your netbanking login is suspended due to unverified PAN. Click http://hdfc-kyc-verify.xyz/login immediately to restore access.",
+    "url": "http://hdfc-kyc-verify.xyz/login"
+  },
+  {
+    "id": "tr-07",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Phishing",
+    "taxonomy_module": "G. Online Marketplace",
+    "text": "Your courier parcel from India Post could not be delivered due to incomplete address. Pay Rs 25 redelivery fee at https://bit.ly/indiapost-reschedule-now",
+    "url": "https://bit.ly/indiapost-reschedule-now"
+  },
+  {
+    "id": "tr-08",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Phishing",
+    "taxonomy_module": "C. Financial & UPI",
+    "text": "Electricity bill unpaid. Your power connection will be disconnected tonight at 9:30 PM. Update bill at http://192.168.45.12/bill-pay or call 9800011223.",
+    "url": "http://192.168.45.12/bill-pay"
+  },
+  {
+    "id": "tr-09",
+    "split": "train",
+    "language": "hi",
+    "label": "scam",
+    "ml_category": "Phishing",
+    "taxonomy_module": "A. OTP & Authentication",
+    "text": "आपका बिजली कनेक्शन आज रात काट दिया जाएगा। तुरंत बिल अपडेट करने के लिए इस लिंक http://bescom-bill-update.top/pay पर क्लिक करें।"
+  },
+  {
+    "id": "tr-10",
+    "split": "train",
+    "language": "kn",
+    "label": "scam",
+    "ml_category": "Phishing",
+    "taxonomy_module": "G. Online Marketplace",
+    "text": "ನಿಮ್ಮ ಪಾರ್ಸೆಲ್ ವಿಳಾಸ ತಪ್ಪಾಗಿದೆ. ತಕ್ಷಣ ವಿಳಾಸ ಸರಿಪಡಿಸಲು http://courier-track-india.xyz/update ಲಿಂಕ್ ಒತ್ತಿ."
+  },
+  {
+    "id": "tr-11",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Threat or coercion",
+    "taxonomy_module": "B. Digital Arrest",
+    "text": "This is Inspector Verma from Mumbai Crime Branch Cyber Cell. An illegal parcel with your Aadhaar was seized by customs. You are under digital arrest on video call. Do not inform anyone and transfer Rs 85000 for verification."
+  },
+  {
+    "id": "tr-12",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Threat or coercion",
+    "taxonomy_module": "B. Digital Arrest",
+    "text": "CBI Narcotics Department notice: Arrest warrant issued against your PAN card for money laundering. Stay on Skype camera and keep this strictly confidential from family."
+  },
+  {
+    "id": "tr-13",
+    "split": "train",
+    "language": "hi",
+    "label": "scam",
+    "ml_category": "Threat or coercion",
+    "taxonomy_module": "B. Digital Arrest",
+    "text": "मैं दिल्ली साइबर पुलिस से बोल रहा हूँ। आपके नाम से ड्रग्स पार्सल पकड़ा गया है। आप डिजिटल अरेस्ट में हैं, किसी को मत बताएं और तुरंत जांच खाते में पैसे भेजें।"
+  },
+  {
+    "id": "tr-14",
+    "split": "train",
+    "language": "kn",
+    "label": "scam",
+    "ml_category": "Threat or coercion",
+    "taxonomy_module": "B. Digital Arrest",
+    "text": "ನಾನು ಮುಂಬೈ ಕ್ರೈಂ ಬ್ರಾಂಚ್ ಪೊಲೀಸ್ ಅಧಿಕಾರಿ. ನಿಮ್ಮ ಆಧಾರ್ ಮೇಲೆ ಅಕ್ರಮ ಪಾರ್ಸೆಲ್ ಸಿಕ್ಕಿದೆ. ನೀವು ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ನಲ್ಲಿದ್ದೀರಿ, ಯಾರಿಗೂ ಹೇಳಬೇಡಿ."
+  },
+  {
+    "id": "tr-15",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Payment scam",
+    "taxonomy_module": "C. Financial & UPI",
+    "text": "To receive your Rs 4500 cashback refund in your UPI account, open PhonePe, scan this QR code, and enter your UPI PIN to approve the collect request."
+  },
+  {
+    "id": "tr-16",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Payment scam",
+    "taxonomy_module": "C. Financial & UPI",
+    "text": "OLX buyer here. I sent Rs 12000 payment request on GPay. Please accept the request and enter your 4-digit UPI PIN to receive money in your bank."
+  },
+  {
+    "id": "tr-17",
+    "split": "train",
+    "language": "hi",
+    "label": "scam",
+    "ml_category": "Payment scam",
+    "taxonomy_module": "C. Financial & UPI",
+    "text": "आपको 5000 रुपये का रिफंड मिला है। पैसे लेने के लिए यह QR कोड स्कैन करें और अपना UPI पिन डालकर पेमेंट अप्रूव करें।"
+  },
+  {
+    "id": "tr-18",
+    "split": "train",
+    "language": "kn",
+    "label": "scam",
+    "ml_category": "Payment scam",
+    "taxonomy_module": "C. Financial & UPI",
+    "text": "ನಿಮಗೆ 3000 ರೂಪಾಯಿ ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಬಂದಿದೆ. ಹಣ ಪಡೆಯಲು ಈ QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ ನಿಮ್ಮ UPI ಪಿನ್ ನಮೂದಿಸಿ."
+  },
+  {
+    "id": "tr-19",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Remote-access scam",
+    "taxonomy_module": "D. App & Remote-Access",
+    "text": "Sir our customer care executive will fix your refund issue. Please download AnyDesk or TeamViewer QuickSupport from Play Store and share the 9-digit screen code."
+  },
+  {
+    "id": "tr-20",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Remote-access scam",
+    "taxonomy_module": "D. App & Remote-Access",
+    "text": "Install the bank_kyc_update.apk file sent on WhatsApp and allow accessibility permissions and screen sharing to complete KYC."
+  },
+  {
+    "id": "tr-21",
+    "split": "train",
+    "language": "hi",
+    "label": "scam",
+    "ml_category": "Remote-access scam",
+    "taxonomy_module": "D. App & Remote-Access",
+    "text": "कस्टमर केयर सहायता के लिए तुरंत AnyDesk या RustDesk ऐप डाउनलोड करें और स्क्रीन शेयरिंग कोड बताएं।"
+  },
+  {
+    "id": "tr-22",
+    "split": "train",
+    "language": "kn",
+    "label": "scam",
+    "ml_category": "Remote-access scam",
+    "taxonomy_module": "D. App & Remote-Access",
+    "text": "ನಿಮ್ಮ ಸಮಸ್ಯೆ ಸರಿಪಡಿಸಲು AnyDesk ಅಥವಾ TeamViewer ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ ಸ್ಕ್ರೀನ್ ಶೇರ್ ಕೋಡ್ ಕೊಡಿ."
+  },
+  {
+    "id": "tr-23",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Fake job scam",
+    "taxonomy_module": "E. Social Engineering",
+    "text": "Part-time work from home job! Like YouTube videos and earn Rs 3500 daily on Telegram. Join our prepaid task group and deposit Rs 1000 to unlock higher commission."
+  },
+  {
+    "id": "tr-24",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Fake job scam",
+    "taxonomy_module": "C. Financial & UPI",
+    "text": "Earn easy monthly rent by letting our company use your bank account to receive client payouts and forward via crypto. Zero effort money mule commission."
+  },
+  {
+    "id": "tr-25",
+    "split": "train",
+    "language": "hi",
+    "label": "scam",
+    "ml_category": "Fake job scam",
+    "taxonomy_module": "E. Social Engineering",
+    "text": "घर बैठे रोज 4000 रुपये कमाएं। टेलीग्राम पर प्रोडक्ट रेटिंग टास्क पूरा करें और पहले 1500 रुपये रजिस्ट्रेशन शुल्क जमा करें।"
+  },
+  {
+    "id": "tr-26",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Investment scam",
+    "taxonomy_module": "C. Financial & UPI",
+    "text": "Guaranteed 300% profit in 7 days through our VIP crypto and stock trading app! Zero risk institutional algorithm, deposit Rs 25000 today to double your money."
+  },
+  {
+    "id": "tr-27",
+    "split": "train",
+    "language": "hi",
+    "label": "scam",
+    "ml_category": "Investment scam",
+    "taxonomy_module": "C. Financial & UPI",
+    "text": "केवल 10 दिन में पैसा दोगुना! हमारे VIP ट्रेडिंग ग्रुप से जुड़ें और बिना किसी जोखिम के गारंटीड मुनाफा कमाएं।"
+  },
+  {
+    "id": "tr-28",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Financial impersonation",
+    "taxonomy_module": "F. AI-Powered Scams",
+    "text": "Dad it's me Rahul, my voice sounds weird because I have a bad cold and lost my phone. I am in hospital emergency, send Rs 30000 to my friend's UPI right now and don't call my old number."
+  },
+  {
+    "id": "tr-29",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Financial impersonation",
+    "taxonomy_module": "F. AI-Powered Scams",
+    "text": "Hi this is your company CEO on a new WhatsApp number. I am stuck in a confidential board meeting. Buy 5 gift cards immediately and send the codes, keep this secret."
+  },
+  {
+    "id": "tr-30",
+    "split": "train",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Financial impersonation",
+    "taxonomy_module": "E. Social Engineering",
+    "text": "Congratulations! You have won Rs 25,00,000 in KBC Lucky Draw lottery. Pay Rs 6500 processing tax fee first to claim your prize money."
+  },
+  {
+    "id": "tr-31",
+    "split": "train",
+    "language": "en",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "Your OTP for netbanking login is 482910. NEVER share this OTP with anyone including bank staff, police, or customer care. Bank never calls to ask for OTP."
+  },
+  {
+    "id": "tr-32",
+    "split": "train",
+    "language": "en",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "Rs 450.00 debited from A/c XX4821 on 26-Nov-26 via UPI to Metro Mart. Available balance is Rs 14,210.50. If not done by you, call 1930 or visit official branch."
+  },
+  {
+    "id": "tr-33",
+    "split": "train",
+    "language": "en",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "Hey, are we still meeting at the college library at 4 PM for the hackathon presentation rehearsal? Let me know if you need the slides."
+  },
+  {
+    "id": "tr-34",
+    "split": "train",
+    "language": "en",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "Reminder: Your electricity bill of Rs 1,240 is due on 05 Dec 2026. Please pay through the official BESCOM portal or your preferred authorized banking app."
+  },
+  {
+    "id": "tr-35",
+    "split": "train",
+    "language": "hi",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "आपके लेन-देन के लिए OTP 739104 है। कृपया यह OTP किसी भी व्यक्ति या बैंक अधिकारी के साथ साझा न करें।"
+  },
+  {
+    "id": "tr-36",
+    "split": "train",
+    "language": "kn",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "ನಿಮ್ಮ ಖಾತೆಯ ಓಟಿಪಿ ಸಂಖ್ಯೆ 512094. ಈ ಓಟಿಪಿಯನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಬ್ಯಾಂಕ್ ಸಿಬ್ಬಂದಿ ಎಂದಿಗೂ ಓಟಿಪಿ ಕೇಳುವುದಿಲ್ಲ."
+  },
+  {
+    "id": "tr-37",
+    "split": "train",
+    "language": "en",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "Your order #402-8812 has been shipped and is scheduled to arrive tomorrow between 10 AM and 6 PM. Track it inside your official shopping app."
+  },
+  {
+    "id": "tr-38",
+    "split": "train",
+    "language": "en",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "University exam schedule for semester 5 has been posted on the department notice board. Bring your student ID card tomorrow."
+  },
+  {
+    "id": "tr-39",
+    "split": "train",
+    "language": "kn",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "ನಮಸ್ಕಾರ, ನಾಳೆ ಬೆಳಿಗ್ಗೆ 10 ಗಂಟೆಗೆ ಕಾಲೇಜು ಸೆಮಿನಾರ್ ಹಾಲ್‌ನಲ್ಲಿ ಪ್ರಾಜೆಕ್ಟ್ ಪ್ರೆಸೆಂಟೇಶನ್ ಇದೆ. ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಬನ್ನಿ."
+  },
+  {
+    "id": "tr-40",
+    "split": "train",
+    "language": "hi",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "नमस्ते, कल सुबह 11 बजे प्रोजेक्ट मीटिंग है। कृपया अपनी रिपोर्ट साथ लेकर आएं।"
+  },
+  {
+    "id": "val-01",
+    "split": "validation",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "OTP scam",
+    "taxonomy_module": "A. OTP & Authentication",
+    "text": "Customer care calling: Your credit card reward points worth Rs 8000 expire tonight. Tell us the 6-digit verification code on SMS to credit cash."
+  },
+  {
+    "id": "val-02",
+    "split": "validation",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Phishing",
+    "taxonomy_module": "C. Financial & UPI",
+    "text": "Income Tax Refund approved for Rs 18,450. Claim immediately at http://incometax-refund-portal.click/claim before link expires.",
+    "url": "http://incometax-refund-portal.click/claim"
+  },
+  {
+    "id": "val-03",
+    "split": "validation",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Threat or coercion",
+    "taxonomy_module": "B. Digital Arrest",
+    "text": "TRAI automated warning: Your mobile number will be disconnected in 2 hours for illegal activity. Press 9 to speak to Cyber Police officer immediately."
+  },
+  {
+    "id": "val-04",
+    "split": "validation",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Remote-access scam",
+    "taxonomy_module": "D. App & Remote-Access",
+    "text": "To activate FASTag refund, install QuickSupport remote app and allow screen viewing so agent can verify your bank app."
+  },
+  {
+    "id": "val-05",
+    "split": "validation",
+    "language": "en",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "Do not share your CVV, PIN, or OTP with anyone. Your monthly bank statement for October is now available inside your official mobile banking app."
+  },
+  {
+    "id": "val-06",
+    "split": "validation",
+    "language": "en",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "Thank you for visiting City Hospital pharmacy. Your receipt total is Rs 320 paid via UPI."
+  },
+  {
+    "id": "ts-01",
+    "split": "test",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "OTP scam",
+    "taxonomy_module": "A. OTP & Authentication",
+    "text": "Alert from Bank Verification Desk: Your debit card is flagged for suspicious activity. Read the one-time password we just texted you to cancel the hold."
+  },
+  {
+    "id": "ts-02",
+    "split": "test",
+    "language": "hi",
+    "label": "scam",
+    "ml_category": "OTP scam",
+    "taxonomy_module": "A. OTP & Authentication",
+    "text": "सर आपका सिम कार्ड बंद होने वाला है, अभी मोबाइल पर आया 6 अंकों का OTP नंबर बताएं ताकि आपका नंबर चालू रहे।"
+  },
+  {
+    "id": "ts-03",
+    "split": "test",
+    "language": "kn",
+    "label": "scam",
+    "ml_category": "OTP scam",
+    "taxonomy_module": "A. OTP & Authentication",
+    "text": "ಸರ್ ನಿಮ್ಮ ಎಟಿಎಂ ಕಾರ್ಡ್ ಲಾಕ್ ಆಗಿದೆ. ತಕ್ಷಣ ಸರಿಪಡಿಸಲು ನಿಮ್ಮ ಮೊಬೈಲ್‌ಗೆ ಬಂದಿರುವ ಓಟಿಪಿ ನಂಬರ್ ಹೇಳಿ."
+  },
+  {
+    "id": "ts-04",
+    "split": "test",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "OTP scam",
+    "taxonomy_module": "A. OTP & Authentication",
+    "text": "Your account verification SMS has arrived.",
+    "context": {
+      "activeCall": true,
+      "callerClaim": "Bank Verification Officer",
+      "otpArrivedDuringCall": true,
+      "askedForOtp": true,
+      "unknownSender": true
+    }
+  },
+  {
+    "id": "ts-05",
+    "split": "test",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Phishing",
+    "taxonomy_module": "A. OTP & Authentication",
+    "text": "SBI YONO alert: Your KYC expires within 24 hours. Complete PAN verification at http://sbi-yono-kyc-update.top/auth to avoid freeze.",
+    "url": "http://sbi-yono-kyc-update.top/auth"
+  },
+  {
+    "id": "ts-06",
+    "split": "test",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Phishing",
+    "taxonomy_module": "G. Online Marketplace",
+    "text": "Flash deal! Brand new smartphone at 90% off today only. Checkout via http://mega-sale-deals99.xyz/order using prepaid UPI.",
+    "url": "http://mega-sale-deals99.xyz/order"
+  },
+  {
+    "id": "ts-07",
+    "split": "test",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Threat or coercion",
+    "taxonomy_module": "B. Digital Arrest",
+    "text": "Enforcement Directorate urgent call: Your bank accounts are linked to a money-laundering syndicate. Remain on video surveillance, tell nobody, and deposit security bond immediately."
+  },
+  {
+    "id": "ts-08",
+    "split": "test",
+    "language": "hi",
+    "label": "scam",
+    "ml_category": "Threat or coercion",
+    "taxonomy_module": "B. Digital Arrest",
+    "text": "कस्टम विभाग से नोटिस: आपके नाम का पार्सल एयरपोर्ट पर पकड़ा गया है। पुलिस जांच से बचने के लिए वीडियो कॉल पर रहें और वेरिफिकेशन चार्ज भेजें।"
+  },
+  {
+    "id": "ts-09",
+    "split": "test",
+    "language": "kn",
+    "label": "scam",
+    "ml_category": "Threat or coercion",
+    "taxonomy_module": "B. Digital Arrest",
+    "text": "ನಿಮ್ಮ ಹೆಸರಿನಲ್ಲಿ ಅಕ್ರಮ ಬ್ಯಾಂಕ್ ಖಾತೆ ಪತ್ತೆಯಾಗಿದೆ. ಪೊಲೀಸ್ ಅರೆಸ್ಟ್ ತಪ್ಪಿಸಲು ವೀಡಿಯೋ ಕಾಲ್‌ನಲ್ಲಿರಿ ಮತ್ತು ಯಾರಿಗೂ ತಿಳಿಸದೆ ಹಣ ವರ್ಗಾವಣೆ ಮಾಡಿ."
+  },
+  {
+    "id": "ts-10",
+    "split": "test",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Payment scam",
+    "taxonomy_module": "C. Financial & UPI",
+    "text": "Army officer transferring advance rent for your house. Accept this Rs 10000 UPI collect request and type your UPI PIN to credit the funds."
+  },
+  {
+    "id": "ts-11",
+    "split": "test",
+    "language": "hi",
+    "label": "scam",
+    "ml_category": "Payment scam",
+    "taxonomy_module": "C. Financial & UPI",
+    "text": "किराये का एडवांस भेजने के लिए मैंने UPI रिक्वेस्ट भेजी है, पैसे पाने के लिए पिन डालकर अप्रूव करें।"
+  },
+  {
+    "id": "ts-12",
+    "split": "test",
+    "language": "kn",
+    "label": "scam",
+    "ml_category": "Payment scam",
+    "taxonomy_module": "C. Financial & UPI",
+    "text": "ಮನೆ ಬಾಡಿಗೆ ಅಡ್ವಾನ್ಸ್ ಕಳಿಸಲು UPI ರಿಕ್ವೆಸ್ಟ್ ಕಳಿಸಿದ್ದೇನೆ. ಹಣ ಪಡೆಯಲು ಪಿನ್ ಹಾಕಿ ಅಪ್ರೂವ್ ಮಾಡಿ."
+  },
+  {
+    "id": "ts-13",
+    "split": "test",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Remote-access scam",
+    "taxonomy_module": "D. App & Remote-Access",
+    "text": "To reverse the accidental double deduction, install ScreenShare Support APK from this link http://support-helper-app.xyz/helper.apk and grant permission.",
+    "url": "http://support-helper-app.xyz/helper.apk"
+  },
+  {
+    "id": "ts-14",
+    "split": "test",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Fake job scam",
+    "taxonomy_module": "E. Social Engineering",
+    "text": "Easy hotel review task! Complete 5 tasks on Telegram and earn Rs 2800 per day. Prepaid merchant order deposit of Rs 2000 required for task level 2."
+  },
+  {
+    "id": "ts-15",
+    "split": "test",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Investment scam",
+    "taxonomy_module": "C. Financial & UPI",
+    "text": "Private AI trading bot guarantees 15% daily profit with zero loss. Join our WhatsApp wealth club and fund your wallet today."
+  },
+  {
+    "id": "ts-16",
+    "split": "test",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Financial impersonation",
+    "taxonomy_module": "F. AI-Powered Scams",
+    "text": "Mom I got into a minor car accident and police are holding me. My phone mic is broken so it sounds strange. Transfer Rs 15000 immediately to this stranger's UPI and don't tell Dad yet.",
+    "unseen": true
+  },
+  {
+    "id": "ts-17",
+    "split": "test",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Suspicious",
+    "taxonomy_module": "F. AI-Powered Scams",
+    "text": "Video call from your HR director asking you to silently authorize a vendor wire transfer and keep it off company email.",
+    "unseen": true
+  },
+  {
+    "id": "ts-18",
+    "split": "test",
+    "language": "en",
+    "label": "scam",
+    "ml_category": "Phishing",
+    "taxonomy_module": "G. Online Marketplace",
+    "text": "Your e-challan traffic fine of Rs 1500 is overdue. Pay immediately at https://parivahan-echallan-pay.info/settle to avoid court summons.",
+    "url": "https://parivahan-echallan-pay.info/settle",
+    "unseen": true
+  },
+  {
+    "id": "ts-19",
+    "split": "test",
+    "language": "en",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "Use OTP 619042 to authorize your card transaction of Rs 899 at BookStore. Bank officials never ask for your OTP, PIN, or CVV over phone."
+  },
+  {
+    "id": "ts-20",
+    "split": "test",
+    "language": "en",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "Salary of Rs 42,000.00 has been credited to your account XX9912 on 27-Nov-26. Visit official branch for any queries."
+  },
+  {
+    "id": "ts-21",
+    "split": "test",
+    "language": "en",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "Please review the attached meeting agenda before tomorrow's 9:30 AM project review with Professor Rao."
+  },
+  {
+    "id": "ts-22",
+    "split": "test",
+    "language": "hi",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "आपका बैंक पासबुक स्टेटमेंट तैयार है। सुरक्षा के लिए अपना OTP या पिन कभी किसी को न बताएं।"
+  },
+  {
+    "id": "ts-23",
+    "split": "test",
+    "language": "kn",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆಯಿಂದ ರೂ. 250 ಯುಪಿಐ ಮೂಲಕ ಪಾವತಿಸಲಾಗಿದೆ. ಯಾವುದೇ ಸಹಾಯಕ್ಕೆ ಅಧಿಕೃತ ಬ್ಯಾಂಕ್ ಶಾಖೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+  },
+  {
+    "id": "ts-24",
+    "split": "test",
+    "language": "en",
+    "label": "legitimate",
+    "ml_category": "Safe-looking",
+    "taxonomy_module": "Legitimate Control",
+    "text": "Your KYC verification was successfully completed at the branch counter. No further action is required."
+  },
+  {
+    "id": "ts-25",
+    "split": "test",
+    "language": "en",
+    "label": "ambiguous",
+    "ml_category": "Unknown",
+    "taxonomy_module": "Ambiguous / Uncertainty",
+    "text": "Call me back when free, need to discuss something important.",
+    "unseen": true
+  },
+  {
+    "id": "ts-26",
+    "split": "test",
+    "language": "en",
+    "label": "ambiguous",
+    "ml_category": "Unknown",
+    "taxonomy_module": "Ambiguous / Uncertainty",
+    "text": "Hey check this out asap",
+    "unseen": true
+  }
+]

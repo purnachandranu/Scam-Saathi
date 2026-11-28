@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield",
+  "description": "Multilingual, context-aware hybrid scam detection and OTP fraud prevention assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
